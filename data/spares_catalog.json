@@ -1,0 +1,21 @@
+{
+  "WTG-04-YAW-02": {
+    "equipment_name": "Nacelle Yaw Drive Assembly #2",
+    "criticality": "high",
+    "verified_spares": [
+      {"sku": "YAW-MTR-4.5KW", "name": "4.5kW 3-Phase Brake Motor"},
+      {"sku": "BRK-PAD-YN04", "name": "Electromagnetic Yaw Brake Pad Set"},
+      {"sku": "OIL-SYN-320", "name": "Synthetic Gear Oil ISO VG 320 (20L)"}
+    ],
+    "sop_notes": "Mandatory LOTO on main yaw breaker Q14 before opening motor terminal box. Normal gearbox oil temp is below 65C."
+  },
+  "PUMP-CW-01": {
+    "equipment_name": "Cooling Water Centrifugal Pump #1",
+    "criticality": "medium",
+    "verified_spares": [
+      {"sku": "SEAL-MECH-55MM", "name": "55mm SiC Mechanical Shaft Seal"},
+      {"sku": "BRG-SKF-6310", "name": "Deep Groove Ball Bearing 6310-2Z"}
+    ],
+    "sop_notes": "Close suction and discharge isolation valves and drain casing before seal inspection."
+  }
+}
